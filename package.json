@@ -1,6 +1,6 @@
 {
   "name": "funny-chinese-name",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "一个搞笑中文昵称生成器，支持多种风格和自定义配置",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
