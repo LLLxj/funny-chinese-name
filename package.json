@@ -1,0 +1,46 @@
+{
+  "name": "funny-chinese-name",
+  "version": "1.0.0",
+  "description": "一个搞笑中文昵称生成器，支持多种风格和自定义配置",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "funny-name": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nickname",
+    "chinese",
+    "funny",
+    "name-generator",
+    "昵称",
+    "搞笑",
+    "生成器"
+  ],
+  "author": "liuzijian",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LLLxj/funny-chinese-name.git"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.0",
+    "ts-jest": "^29.1.0"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
